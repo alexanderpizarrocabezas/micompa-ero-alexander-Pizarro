@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Russo+One&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --ds-black: #0a0a0c;
+  --ds-coal: #17181b;
+  --ds-stone: #222328;
+  --ds-panel: #1c1d21;
+  --ds-red: #ff3040;
+  --ds-red-bright: #ff6872;
+  --ds-cyan: #32dfff;
+  --ds-yellow: #ffd447;
+  --ds-paper: #f7f5f0;
+  --ds-ash: #e4e1d8;
+  --ds-border: rgba(255, 48, 64, 0.32);
+}
+
+* {
+  scrollbar-color: var(--ds-red) var(--ds-black);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Barlow Condensed', 'Trebuchet MS', sans-serif;
+  color-scheme: dark;
+  color: var(--ds-ash);
+  background:
+    radial-gradient(ellipse at 12% 4%, rgba(255, 48, 64, 0.14), transparent 28rem),
+    radial-gradient(ellipse at 90% 22%, rgba(50, 223, 255, 0.1), transparent 26rem),
+    radial-gradient(ellipse at 72% 95%, rgba(255, 212, 71, 0.08), transparent 30rem),
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.018) 0 1px, transparent 1px 9px),
+    var(--ds-black);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(115deg, rgba(0, 0, 0, 0.22), transparent 35%, transparent 65%, rgba(0, 0, 0, 0.36));
+}
+
+h1, h2, h3, nav, button, label, .font-semibold {
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+}
+
+h1, h2, h3 {
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+::selection {
+  color: var(--ds-black);
+  background: var(--ds-red);
+}
+
+.bg-neutral-50,
+.bg-neutral-100,
+.bg-neutral-950,
+.bg-white {
+  background-color: var(--ds-coal) !important;
+}
+
+.border-neutral-200,
+.border-neutral-300,
+.border-neutral-100 {
+  border-color: var(--ds-border) !important;
+}
+
+.text-neutral-900,
+.text-neutral-800,
+.text-neutral-700,
+.text-cft-carbon {
+  color: var(--ds-paper) !important;
+}
+
+.text-neutral-600,
+.text-neutral-500,
+.text-neutral-400 {
+  color: #aaa9a1 !important;
+}
+
+.text-violet-600,
+.text-violet-700,
+.text-cft-naranja {
+  color: var(--ds-red-bright) !important;
+}
+
+.bg-violet-50,
+.bg-violet-100,
+.bg-cft-durazno\/20 {
+  background-color: rgba(50, 223, 255, 0.11) !important;
+}
+
+article,
+form,
+.rounded-2xl,
+.rounded-3xl {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
+}
+
+article,
+.bg-white {
+  background-image: linear-gradient(145deg, rgba(255, 255, 255, 0.018), transparent 55%) !important;
+}
+
+input,
+textarea,
+select {
+  background-color: #101113 !important;
+  color: var(--ds-paper) !important;
+  border-color: rgba(50, 223, 255, 0.32) !important;
+  caret-color: var(--ds-red);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #777a7b !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--ds-red-bright) !important;
+  box-shadow: 0 0 0 2px rgba(255, 48, 64, 0.17) !important;
+  background-color: #17181b !important;
+}
+
+button,
+a {
+  transition: color 180ms ease, border-color 180ms ease, background 180ms ease, opacity 180ms ease, transform 180ms ease;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--ds-yellow) !important;
+  outline-offset: 3px;
+}
+
+.bg-gradient-to-r {
+  background-image: linear-gradient(105deg, var(--ds-red) 0%, #ff6845 55%, var(--ds-yellow) 100%) !important;
+  color: #171012 !important;
+  border: 1px solid rgba(255, 212, 71, 0.8);
+  box-shadow: 4px 5px 0 rgba(0, 0, 0, 0.3), 0 0 20px rgba(255, 48, 64, 0.16);
+}
+
+.bg-gradient-to-tr,
+.bg-gradient-to-br {
+  background-image: linear-gradient(135deg, var(--ds-cyan), var(--ds-red), var(--ds-yellow)) !important;
+}
+
+.bg-violet-600,
+.bg-cft-naranja,
+.bg-cft-carbon {
+  background-color: var(--ds-red) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 212, 71, 0.8);
+}
+
+header.sticky {
+  background: rgba(10, 10, 12, 0.94) !important;
+  border-bottom: 1px solid var(--ds-border) !important;
+  backdrop-filter: blur(10px);
+}
+
+nav a {
+  letter-spacing: 0.06em;
+}
